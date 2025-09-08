@@ -1,0 +1,63 @@
+.whole_wrapper{
+    display: flex;
+    gap: 50px;
+
+}
+.inside_wrapper{
+    width: 510px;
+    height: 520px;
+    text-align: center;
+    border: 1px solid rgb(196, 195, 195);
+    border-radius: 5px;
+    margin-left: auto;
+}
+.heading a{
+    color: orange;
+    text-decoration: none;
+}
+.input>form>div input{
+    width: 80%;
+    padding: 20px;
+    border-radius: 10px;
+}
+.input>form>div:nth-child(2){
+   display: flex;
+    gap: 30px;
+    padding-left: 30px;
+ 
+}
+.input>form>div:nth-child(2) input{
+      width: 35%;
+    padding: 20px;
+   
+}
+.input p>a{
+    color: rgb(218, 143, 4);
+}
+.input button{
+    padding: 15px;
+    width: 90%;
+    border-radius: 10px;
+    color: white;
+    background-color: rgb(103, 103, 216);
+    border: 0;
+}
+.detail{
+    width: 510px;
+    margin-right: auto;
+}
+.detail button{
+    padding: 15px;
+    border-radius: 7px;
+    color: white;
+    background-color: orange;
+    border: 0;
+    margin-top: 30px;
+}
+.detail button:hover{
+    background-color: rgb(146, 95, 0);
+    cursor: pointer;
+}
+.error{
+    color: red;
+}

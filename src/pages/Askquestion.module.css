@@ -1,0 +1,40 @@
+.ask_wrapper{
+    width: 500px;
+    margin-left: 250px;
+}
+.steps div{
+    margin-left: 20px;
+}
+.steps p{
+    margin-left: 40px;
+    margin-top: -25px;
+}
+.steps h1{
+    font-size: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.feild{
+    margin-top: 80px;
+    width: 500px;
+    text-align: center;
+}
+.feild>input{
+    width: 480px;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+.feild>input:nth-child(2){
+    height: 40px;
+}
+.feild>input:nth-child(3){
+    height: 100px;
+}
+.feild button{
+    padding: 13px;
+    background-color: rgb(71, 71, 255);
+    color: white;
+    border-radius: 7px;
+    margin-right: 385px;
+    margin-top: 20px;
+}

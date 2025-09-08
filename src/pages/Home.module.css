@@ -1,0 +1,80 @@
+.wrapper{
+    width: 920px;
+    margin: 0 auto;
+    margin-top: 100px;
+}
+.header{
+    display: flex;
+    gap: 670px;
+
+}
+.header button{
+    height: 35px;
+    width: 120px;
+    border-radius: 10px;
+    background-color: rgb(114, 114, 189);
+    color: white;
+    cursor: pointer;
+}
+.header>a{
+ color: white;
+ text-decoration: none;
+ border: 1px solid blue;
+ background-color: rgb(102, 102, 170);
+ border-radius: 4px;
+ padding: 0 15px;
+padding-top: 15px;
+}
+.search input{
+    padding: 8px;
+    width: 900px;
+    border-radius: 8px;
+}
+.search{
+    margin-bottom: 30px;
+}
+.the_main a{
+    text-decoration: none;
+    color: black;
+}
+.wrapit{
+    display: flex;
+}
+.user_Wrapper{
+    width: 200px;
+    box-sizing: border-box;
+    text-align: center;
+    padding-left: 20px;
+}
+.userIcon >img{
+    height: 90px;
+    margin-top: 40px;
+}
+.userIcon{
+    height: 160px;
+    width: 160px;
+    border: 1px solid black;
+    border-radius: 160px;
+    text-align: center;
+}
+.userIcon:hover{
+    background-color: #1d1f36;
+    
+}
+.userIcon:hover img {
+  filter: grayscale(100%) brightness(0) invert(1); /* Example: turns white */
+}
+.userName{
+
+    font-weight: bolder;
+}
+.title_wrap{
+    width: 500px;
+    /* text-align: center; */
+    padding-top: 80px;
+    padding-left: 90px;
+}
+
+.icon_arrow{
+    padding-top: 80px;
+}
